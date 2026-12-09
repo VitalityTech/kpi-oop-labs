@@ -5,8 +5,12 @@ let activeDialogWindow = null;
 class DialogManager {
   static closeActiveDialog() {
     if (activeDialogWindow && !activeDialogWindow.isDestroyed()) {
+      const parent = activeDialogWindow.getParentWindow();
       activeDialogWindow.removeAllListeners("closed");
       activeDialogWindow.close();
+      if (parent && !parent.isDestroyed()) {
+        parent.focus();
+      }
     }
     activeDialogWindow = null;
   }
@@ -35,6 +39,9 @@ class DialogManager {
     win.on("closed", () => {
       if (activeDialogWindow === win) {
         activeDialogWindow = null;
+        if (parentWindow && !parentWindow.isDestroyed()) {
+          parentWindow.focus();
+        }
         if (typeof onClosedByUser === "function") {
           onClosedByUser();
         }
