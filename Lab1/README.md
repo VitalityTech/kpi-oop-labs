@@ -4,6 +4,8 @@
 
 ## Схема модульної структури проєкту Lab1
 
+![Схема модульної структури проєкту Lab1](structure_diagram.png)
+
 ```mermaid
 erDiagram
     LAB1_MAIN {
