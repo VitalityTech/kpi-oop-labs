@@ -1,0 +1,14 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "OOP Lab 5 - Variant 6 (FIOT KPI)",
+  "main": "Lab5.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . Lab5 --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
