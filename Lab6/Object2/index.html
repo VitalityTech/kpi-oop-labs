@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Object2 — Генератор вектора (double)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 14px;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      font-size: 13px;
+      background: #f8fafc;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .header {
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      background: #e2e8f0;
+      border-radius: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+    }
+    .meta {
+      font-size: 12px;
+      font-weight: 400;
+      color: #475569;
+    }
+    .grid-wrap {
+      flex: 1;
+      overflow: auto;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Consolas", monospace;
+      font-size: 13px;
+    }
+    td {
+      border: 1px solid #e2e8f0;
+      padding: 6px 8px;
+      text-align: right;
+    }
+    .empty {
+      color: #64748b;
+      text-align: center;
+      padding: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span>Object2: Згенерований вектор (double)</span>
+    <span class="meta" id="metaLabel">Очікування команди від Lab6...</span>
+  </div>
+  <div class="grid-wrap" id="gridWrap">
+    <div class="empty">Дані ще не згенеровані.</div>
+  </div>
+  <script src="./renderer.js"></script>
+</body>
+</html>
