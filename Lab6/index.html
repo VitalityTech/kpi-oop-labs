@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lab6 — Менеджер програмної системи</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      font-size: 13px;
+      background: #f8fafc;
+      color: #1e293b;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .info {
+      padding: 10px 12px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 4px;
+      margin-bottom: 12px;
+      line-height: 1.45;
+    }
+    .log-title {
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    #logBox {
+      flex: 1;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 10px;
+      font-family: "Consolas", monospace;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .log-item {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="info">
+    <strong>Lab6 (Менеджер, варіант 6 → Ж mod 4 = 2)</strong><br />
+    PID процесу Lab6: <span id="pidLabel">-</span><br />
+    Оберіть у меню <b>«Робота → Виконати завдання...»</b> для введення параметрів <b>n, Min, Max</b>.
+  </div>
+  <div class="log-title">Журнал обміну повідомленнями:</div>
+  <div id="logBox"></div>
+  <script src="./renderer.js"></script>
+</body>
+</html>
