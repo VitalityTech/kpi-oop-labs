@@ -33,8 +33,17 @@ class Lab5Application {
   }
 
   sendToRenderer(channel, data) {
-    if (this.mainWindow && !this.mainWindow.isDestroyed()) {
-      this.mainWindow.webContents.send(channel, data);
+    if (this.isQuitting) return;
+    const win = this.mainWindow;
+    if (!win || win.isDestroyed()) return;
+
+    const wc = win.webContents;
+    if (!wc || wc.isDestroyed() || wc.isCrashed()) return;
+
+    try {
+      wc.send(channel, data);
+    } catch (_) {
+      // Ігноруємо гонку під час закриття вікна
     }
   }
 
